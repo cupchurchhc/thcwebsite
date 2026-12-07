@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Haven Contemporary</title>
+  <meta name="description" content="Get in touch with Haven Contemporary. We represent forward-thinking artists and welcome industry inquiries.">
+  <meta property="og:title" content="Contact — Haven Contemporary">
+  <meta property="og:description" content="Get in touch with Haven Contemporary. We represent forward-thinking artists and welcome industry inquiries.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="../assets/img/og-image.jpg">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/site.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="px">
+      <div class="container header-bar">
+        <a class="logo-link" href="../" aria-label="Haven Contemporary home">
+          <img class="logo logo-header" src="../assets/img/logo-white.png" alt="Haven Contemporary" width="1131" height="437">
+        </a>
+        <nav class="nav-desktop" aria-label="Main">
+          <a class="nav-link" href="../">Home</a>
+          <a class="nav-link" href="../artists/">Artists</a>
+          <a class="nav-link" href="../contact/" aria-current="page">Contact</a>
+        </nav>
+        <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false"><svg class="icon-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg><svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+      </div>
+    </div>
+    <nav class="nav-mobile" aria-label="Mobile">
+        <a href="../">Home</a>
+        <a href="../artists/">Artists</a>
+        <a href="../contact/" aria-current="page">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-page px">
+      <div class="container hero-anim">
+        <p class="eyebrow">Get in Touch</p>
+        <h1 class="display pre">LET'S
+TALK.</h1>
+      </div>
+    </section>
+
+    <section class="contact-section px">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <p class="contact-intro">Whether you're an artist looking for representation or an industry partner, we want to hear from you.</p>
+          <div class="rule"></div>
+          <div class="contact-meta">
+            <p class="eyebrow">Management</p>
+            <p class="who">Haven Contemporary</p>
+            <a class="mail" href="mailto:cupchurch@thehavencontemporary.com">cupchurch@thehavencontemporary.com</a>
+          </div>
+        </div>
+
+        <form id="contact-form" class="reveal delay" action="https://formsubmit.co/ajax/cupchurch@thehavencontemporary.com" method="POST" novalidate
+              data-submit-label="Send Message" data-sending-label="Sending..."
+              data-success-message="Message received. We'll be in touch."
+              data-error-message="Something went wrong. Please try again.">
+          <div class="form-grid">
+            <div class="half-row">
+              <div class="field">
+                <label for="cf-name">Name</label>
+                <input id="cf-name" name="name" type="text" placeholder="Your name" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="cf-email">Email</label>
+                <input id="cf-email" name="email" type="email" placeholder="Your email" autocomplete="email" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="cf-subject">Subject</label>
+              <input id="cf-subject" name="subject" type="text" placeholder="Subject">
+            </div>
+            <div class="field">
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" name="message" rows="6" placeholder="Tell us about yourself or your inquiry..." required></textarea>
+            </div>
+          </div>
+          <div class="hp" aria-hidden="true">
+            <label for="cf-hp">Leave this field empty</label>
+            <input id="cf-hp" type="text" name="_honey" tabindex="-1" autocomplete="off">
+          </div>
+          <div class="form-actions">
+            <button class="cta" type="submit"><span class="label">Send Message</span> <span class="arrow" aria-hidden="true">&rarr;</span></button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer px">
+    <div class="container footer-inner">
+      <a class="logo-link" href="../" aria-label="Haven Contemporary home">
+        <img class="logo logo-footer" src="../assets/img/logo-white.png" alt="Haven Contemporary" width="1131" height="437">
+      </a>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="../">Home</a>
+        <a href="../artists/">Artists</a>
+        <a href="../contact/" aria-current="page">Contact</a>
+      </nav>
+      <p class="copyright">&copy; <span data-year>2026</span> Haven Contemporary. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/site.js" defer></script>
+</body>
+</html>
